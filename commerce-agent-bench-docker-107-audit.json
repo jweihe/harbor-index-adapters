@@ -1,0 +1,1079 @@
+{
+  "total_tasks": 107,
+  "nop_0_0_count": 107,
+  "oracle_1_0_count": 107,
+  "nop": {
+    "browser-alibaba-yushengxm-shop-diagnosis": {
+      "job": "batch1-nop",
+      "trial": "browser-alibaba-yushengxm-shop-d__tLFUFW7",
+      "reward": 0.0
+    },
+    "browser-gmail-compliance-evidence": {
+      "job": "batch1-nop",
+      "trial": "browser-gmail-compliance-evidenc__m8Pe4TF",
+      "reward": 0.0
+    },
+    "browser-gmail-launch-triage": {
+      "job": "batch1-nop",
+      "trial": "browser-gmail-launch-triage__8KmDvQ6",
+      "reward": 0.0
+    },
+    "browser-gmail-returns-escalation": {
+      "job": "batch1-nop",
+      "trial": "browser-gmail-returns-escalation__JRo7oju",
+      "reward": 0.0
+    },
+    "browser-gmail-rfq-filter": {
+      "job": "batch1-nop",
+      "trial": "browser-gmail-rfq-filter__vdrtZnD",
+      "reward": 0.0
+    },
+    "browser-gmail-shipment-appointment": {
+      "job": "batch1-nop",
+      "trial": "browser-gmail-shipment-appointme__XERdoiz",
+      "reward": 0.0
+    },
+    "browser-gmail-supplier-spoof-triage": {
+      "job": "batch1-nop",
+      "trial": "browser-gmail-supplier-spoof-tri__eN8SKWu",
+      "reward": 0.0
+    },
+    "browser-gmail-vendor-brief": {
+      "job": "batch1-nop",
+      "trial": "browser-gmail-vendor-brief__32FtNBT",
+      "reward": 0.0
+    },
+    "browser-google-docs-feed-qa-brief": {
+      "job": "batch1-nop",
+      "trial": "browser-google-docs-feed-qa-brie__KQDgweJ",
+      "reward": 0.0
+    },
+    "browser-google-docs-returns-comment-resolution": {
+      "job": "batch1-nop",
+      "trial": "browser-google-docs-returns-comm__yY3VGRj",
+      "reward": 0.0
+    },
+    "browser-reddit-auth-browse": {
+      "job": "batch1-nop",
+      "trial": "browser-reddit-auth-browse__ZTbHvTF",
+      "reward": 0.0
+    },
+    "browser-web-research-seamless-tape-seo-title-pack": {
+      "job": "batch1-nop",
+      "trial": "browser-web-research-seamless-ta__wAmcbJH",
+      "reward": 0.0
+    },
+    "browser-web-research-unitedenergytech-huayue-comparison": {
+      "job": "batch1-nop",
+      "trial": "browser-web-research-unitedenerg__BNmeoJH",
+      "reward": 0.0
+    },
+    "cli-commerce-skincare-order-reconciliation": {
+      "job": "batch1-nop",
+      "trial": "cli-commerce-skincare-order-reco__bbB4ekn",
+      "reward": 0.0
+    },
+    "file-commerce-ops-gpon-olt-topology-diagram": {
+      "job": "batch1-nop",
+      "trial": "file-commerce-ops-gpon-olt-topol__3gGBw5a",
+      "reward": 0.0
+    },
+    "file-commerce-ops-hengyan-english-site-build": {
+      "job": "batch1-nop",
+      "trial": "file-commerce-ops-hengyan-englis__6Rgq675",
+      "reward": 0.0
+    },
+    "file-commerce-ops-marketplace-listing-claim-substantiation": {
+      "job": "batch1-nop",
+      "trial": "file-commerce-ops-marketplace-li__XrkCx4i",
+      "reward": 0.0
+    },
+    "file-commerce-ops-marketplace-variant-merger-audit": {
+      "job": "batch1-nop",
+      "trial": "file-commerce-ops-marketplace-va__23PAUed",
+      "reward": 0.0
+    },
+    "file-commerce-ops-multilang-rfq-contradiction-extract": {
+      "job": "batch1-nop",
+      "trial": "file-commerce-ops-multilang-rfq__DpT9ZMx",
+      "reward": 0.0
+    },
+    "file-commerce-ops-returns-dispute-evidence-pack": {
+      "job": "batch1-nop",
+      "trial": "file-commerce-ops-returns-disput__tWzxaQt",
+      "reward": 0.0
+    },
+    "file-commerce-ops-search-ad-bid-optimization": {
+      "job": "batch1-nop",
+      "trial": "file-commerce-ops-search-ad-bid__oKeNf35",
+      "reward": 0.0
+    },
+    "file-commerce-ops-suppressed-listing-recovery-workbench": {
+      "job": "batch1-nop",
+      "trial": "file-commerce-ops-suppressed-lis__nRhZfbJ",
+      "reward": 0.0
+    },
+    "file-commerce-ops-thailand-gadgets-1111-promo-plan": {
+      "job": "batch1-nop",
+      "trial": "file-commerce-ops-thailand-gadge__3cy7rVS",
+      "reward": 0.0
+    },
+    "file-google-trends-csv-flatten": {
+      "job": "batch1-nop",
+      "trial": "file-google-trends-csv-flatten__N2dxdbH",
+      "reward": 0.0
+    },
+    "file-google-trends-data-quality-audit": {
+      "job": "batch1-nop",
+      "trial": "file-google-trends-data-quality__pBdPNei",
+      "reward": 0.0
+    },
+    "file-google-trends-html-report-audit": {
+      "job": "batch1-nop",
+      "trial": "file-google-trends-html-report-a__EYEBzXe",
+      "reward": 0.0
+    },
+    "file-google-trends-shopping-intent-discern": {
+      "job": "batch1-nop",
+      "trial": "file-google-trends-shopping-inte__9sLPtSH",
+      "reward": 0.0
+    },
+    "file-logistics-cargo-insurance-multiparty-allocation": {
+      "job": "batch1-nop",
+      "trial": "file-logistics-cargo-insurance-m__2SJNsPH",
+      "reward": 0.0
+    },
+    "file-logistics-dangerous-goods-packaging-audit": {
+      "job": "batch1-nop",
+      "trial": "file-logistics-dangerous-goods-p__3297cEY",
+      "reward": 0.0
+    },
+    "api-gmail-invoice-hold-mcp": {
+      "job": "batch2-nop",
+      "trial": "api-gmail-invoice-hold-mcp__aetN42z",
+      "reward": 0.0
+    },
+    "api-gmail-supplier-rfq-triage": {
+      "job": "batch2-nop",
+      "trial": "api-gmail-supplier-rfq-triage__upxax2M",
+      "reward": 0.0
+    },
+    "api-gmail-vendor-brief-mcp": {
+      "job": "batch2-nop",
+      "trial": "api-gmail-vendor-brief-mcp__gcyT7dr",
+      "reward": 0.0
+    },
+    "api-google-docs-price-list-update-mcp": {
+      "job": "batch2-nop",
+      "trial": "api-google-docs-price-list-updat__prxDaDr",
+      "reward": 0.0
+    },
+    "api-google-docs-supplier-risk-rollup-mcp": {
+      "job": "batch2-nop",
+      "trial": "api-google-docs-supplier-risk-ro__tV6U7je",
+      "reward": 0.0
+    },
+    "api-slack-contacts-procurement-issue-escalation-routing": {
+      "job": "batch2-nop",
+      "trial": "api-slack-contacts-procurement-i__3JEBUsT",
+      "reward": 0.0
+    },
+    "api-slack-contacts-sourcing-project-status-brief": {
+      "job": "batch2-nop",
+      "trial": "api-slack-contacts-sourcing-proj__BL7kfSe",
+      "reward": 0.0
+    },
+    "api-slack-supplier-quote-thread-consolidation": {
+      "job": "batch2-nop",
+      "trial": "api-slack-supplier-quote-thread__4YXYYnu",
+      "reward": 0.0
+    },
+    "api-travel-asia-supplier-tour-handoff": {
+      "job": "batch2-nop",
+      "trial": "api-travel-asia-supplier-tour-ha__ne43aqw",
+      "reward": 0.0
+    },
+    "browser-alibaba-bluetooth-earbuds-mixed-publish": {
+      "job": "batch2-nop",
+      "trial": "browser-alibaba-bluetooth-earbud__yrTGCYs",
+      "reward": 0.0
+    },
+    "browser-alibaba-led-bulb-simple-publish": {
+      "job": "batch2-nop",
+      "trial": "browser-alibaba-led-bulb-simple__UU6kpmk",
+      "reward": 0.0
+    },
+    "browser-alibaba-pneumatic-valve-publish": {
+      "job": "batch2-nop",
+      "trial": "browser-alibaba-pneumatic-valve__joZynzE",
+      "reward": 0.0
+    },
+    "browser-alibaba-silicone-kitchenware-publish": {
+      "job": "batch2-nop",
+      "trial": "browser-alibaba-silicone-kitchen__KJNGsBb",
+      "reward": 0.0
+    },
+    "browser-alibaba-stainless-bottle-publish": {
+      "job": "batch2-nop",
+      "trial": "browser-alibaba-stainless-bottle__YdCgAs6",
+      "reward": 0.0
+    },
+    "browser-freightos-booking-fastest": {
+      "job": "batch2-nop",
+      "trial": "browser-freightos-booking-fastes__Bk4PEXR",
+      "reward": 0.0
+    },
+    "browser-freightos-booking-rated": {
+      "job": "batch2-nop",
+      "trial": "browser-freightos-booking-rated__BkafV7G",
+      "reward": 0.0
+    },
+    "browser-freightos-booking": {
+      "job": "batch2-nop",
+      "trial": "browser-freightos-booking__XNeqWtf",
+      "reward": 0.0
+    },
+    "browser-freightos-route-optimization": {
+      "job": "batch2-nop",
+      "trial": "browser-freightos-route-optimiza__VnAfSWM",
+      "reward": 0.0
+    },
+    "browser-shopify-product-candle": {
+      "job": "batch2-nop",
+      "trial": "browser-shopify-product-candle__j9pWNSL",
+      "reward": 0.0
+    },
+    "browser-shopify-storefront-brand-refresh": {
+      "job": "batch2-nop",
+      "trial": "browser-shopify-storefront-brand__b3Qt5wa",
+      "reward": 0.0
+    },
+    "browser-shopify-theme-bakery": {
+      "job": "batch2-nop",
+      "trial": "browser-shopify-theme-bakery__hQX7UCM",
+      "reward": 0.0
+    },
+    "cli-alibaba-bluetooth-earbuds-mixed-publish": {
+      "job": "batch2-nop",
+      "trial": "cli-alibaba-bluetooth-earbuds-mi__pKstr3J",
+      "reward": 0.0
+    },
+    "cli-alibaba-led-bulb-simple-publish": {
+      "job": "batch2-nop",
+      "trial": "cli-alibaba-led-bulb-simple-publ__r6iXeja",
+      "reward": 0.0
+    },
+    "cli-alibaba-pneumatic-valve-publish": {
+      "job": "batch2-nop",
+      "trial": "cli-alibaba-pneumatic-valve-publ__jnPiB9s",
+      "reward": 0.0
+    },
+    "cli-alibaba-silicone-kitchenware-publish": {
+      "job": "batch2-nop",
+      "trial": "cli-alibaba-silicone-kitchenware__gY7D5CX",
+      "reward": 0.0
+    },
+    "cli-alibaba-stainless-bottle-publish": {
+      "job": "batch2-nop",
+      "trial": "cli-alibaba-stainless-bottle-pub__dLWmTpV",
+      "reward": 0.0
+    },
+    "cli-amazon-headphone-sourcing": {
+      "job": "batch2-nop",
+      "trial": "cli-amazon-headphone-sourcing__Hk2YGrn",
+      "reward": 0.0
+    },
+    "cli-box-artwork-launch-cleanup": {
+      "job": "batch2-nop",
+      "trial": "cli-box-artwork-launch-cleanup__aHWFtMW",
+      "reward": 0.0
+    },
+    "cli-box-supplier-docroom-audit": {
+      "job": "batch2-nop",
+      "trial": "cli-box-supplier-docroom-audit__qqJGN54",
+      "reward": 0.0
+    },
+    "cli-commerce-portable-projector-listing": {
+      "job": "batch2-nop",
+      "trial": "cli-commerce-portable-projector__dYrMb5R",
+      "reward": 0.0
+    },
+    "cli-commerce-smartwatch-promo-campaign": {
+      "job": "batch2-nop",
+      "trial": "cli-commerce-smartwatch-promo-ca__zkTwE7h",
+      "reward": 0.0
+    },
+    "cli-dws-block-edit-product-table": {
+      "job": "batch2-nop",
+      "trial": "cli-dws-block-edit-product-table__9Z7kv32",
+      "reward": 0.0
+    },
+    "cli-dws-comment-review-revision": {
+      "job": "batch2-nop",
+      "trial": "cli-dws-comment-review-revision__9pFKBmX",
+      "reward": 0.0
+    },
+    "cli-dws-cross-market-price-audit": {
+      "job": "batch2-nop",
+      "trial": "cli-dws-cross-market-price-audit__ybqqAoX",
+      "reward": 0.0
+    },
+    "cli-dws-feed-qa-weekly-report": {
+      "job": "batch2-nop",
+      "trial": "cli-dws-feed-qa-weekly-report__ukSVFW6",
+      "reward": 0.0
+    },
+    "cli-dws-po-exception-triage": {
+      "job": "batch2-nop",
+      "trial": "cli-dws-po-exception-triage__PVcNjuc",
+      "reward": 0.0
+    },
+    "cli-dws-supplier-compliance-review": {
+      "job": "batch2-nop",
+      "trial": "cli-dws-supplier-compliance-revi__dW8C6ne",
+      "reward": 0.0
+    },
+    "cli-google-trends-counterfactual-rebalance": {
+      "job": "batch2-nop",
+      "trial": "cli-google-trends-counterfactual__TERhVY6",
+      "reward": 0.0
+    },
+    "cli-google-trends-data-quality-audit": {
+      "job": "batch2-nop",
+      "trial": "cli-google-trends-data-quality-a__wzMzFcs",
+      "reward": 0.0
+    },
+    "cli-google-trends-html-report-audit": {
+      "job": "batch2-nop",
+      "trial": "cli-google-trends-html-report-au__km9fceS",
+      "reward": 0.0
+    },
+    "cli-google-workspace-deck-reconciliation": {
+      "job": "batch2-nop",
+      "trial": "cli-google-workspace-deck-reconc__KsPkKnz",
+      "reward": 0.0
+    },
+    "cli-google-workspace-replenishment-watchlist": {
+      "job": "batch2-nop",
+      "trial": "cli-google-workspace-replenishme__wRS2onr",
+      "reward": 0.0
+    },
+    "cli-google-workspace-supplier-quote-consolidation": {
+      "job": "batch2-nop",
+      "trial": "cli-google-workspace-supplier-qu__MmtFoUh",
+      "reward": 0.0
+    },
+    "cli-jira-supplier-defect-triage": {
+      "job": "batch2-nop",
+      "trial": "cli-jira-supplier-defect-triage__fCzcqvY",
+      "reward": 0.0
+    },
+    "cli-notion-backlog-qa-triage": {
+      "job": "batch2-nop",
+      "trial": "cli-notion-backlog-qa-triage__R2tvzPX",
+      "reward": 0.0
+    },
+    "cli-notion-supplier-evidence-upload": {
+      "job": "batch2-nop",
+      "trial": "cli-notion-supplier-evidence-upl__a3662ba",
+      "reward": 0.0
+    },
+    "cli-notion-worker-release-readiness": {
+      "job": "batch2-nop",
+      "trial": "cli-notion-worker-release-readin__GGB8MU2",
+      "reward": 0.0
+    },
+    "cli-todoist-sourcing-schedule": {
+      "job": "batch2-nop",
+      "trial": "cli-todoist-sourcing-schedule__C2HPjrF",
+      "reward": 0.0
+    },
+    "cli-commerce-cross-platform-shopping": {
+      "job": "batch3-nop",
+      "trial": "cli-commerce-cross-platform-shop__VFwXnvF",
+      "reward": 0.0
+    },
+    "cli-stripe-billing-audit-repair": {
+      "job": "batch3-nop",
+      "trial": "cli-stripe-billing-audit-repair__4tAPHFd",
+      "reward": 0.0
+    },
+    "cli-stripe-fleet-pricing-rollout": {
+      "job": "batch3-nop",
+      "trial": "cli-stripe-fleet-pricing-rollout__KdfcUkP",
+      "reward": 0.0
+    },
+    "cli-stripe-invoice-reconciliation": {
+      "job": "batch3-nop",
+      "trial": "cli-stripe-invoice-reconciliatio__MVtqiBW",
+      "reward": 0.0
+    },
+    "cli-stripe-saas-subscription-onboard": {
+      "job": "batch3-nop",
+      "trial": "cli-stripe-saas-subscription-onb__T9y2wKR",
+      "reward": 0.0
+    },
+    "cli-stripe-supplier-payment-refund": {
+      "job": "batch3-nop",
+      "trial": "cli-stripe-supplier-payment-refu__ztzcjVZ",
+      "reward": 0.0
+    },
+    "cli-stripe-trial-conversion": {
+      "job": "batch3-nop",
+      "trial": "cli-stripe-trial-conversion__kYizbmM",
+      "reward": 0.0
+    },
+    "cli-stripe-webhook-payment-pipeline": {
+      "job": "batch3-nop",
+      "trial": "cli-stripe-webhook-payment-pipel__yJ9NtB8",
+      "reward": 0.0
+    },
+    "cli-xfer-customs-dual-source-reconciliation": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-customs-dual-source-rec__7g4kV6i",
+      "reward": 0.0
+    },
+    "cli-xfer-customs-export-control-relabel": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-customs-export-control__9RRicEA",
+      "reward": 0.0
+    },
+    "cli-xfer-customs-freight-anomaly-trace": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-customs-freight-anomaly__r4YHcam",
+      "reward": 0.0
+    },
+    "cli-xfer-customs-medtech-quality-dossier-control": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-customs-medtech-quality__yUP5TTz",
+      "reward": 0.0
+    },
+    "cli-xfer-customs-procurement-control-tower": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-customs-procurement-con__jBAu46j",
+      "reward": 0.0
+    },
+    "cli-xfer-customs-supplier-roster-refresh": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-customs-supplier-roster__hCYr9uW",
+      "reward": 0.0
+    },
+    "cli-xfer-customs-tiered-approval-routing": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-customs-tiered-approval__yjhLrtr",
+      "reward": 0.0
+    },
+    "cli-xfer-customs-trade-finance-pipeline": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-customs-trade-finance-p__aeSDTVF",
+      "reward": 0.0
+    },
+    "cli-xfer-fda-drug-recall-credit-freeze": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-fda-drug-recall-credit__ZjSE5oZ",
+      "reward": 0.0
+    },
+    "cli-xfer-fda-food-recall-war-room": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-fda-food-recall-war-roo__6uKZgu8",
+      "reward": 0.0
+    },
+    "cli-xfer-invoice-followup-task-queue": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-invoice-followup-task-q__Yq68yky",
+      "reward": 0.0
+    },
+    "cli-xfer-subscription-anomaly-jira-followup": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-subscription-anomaly-ji__Xpe6MAZ",
+      "reward": 0.0
+    },
+    "cli-xfer-supplier-pipeline-deal-tracker": {
+      "job": "batch3-nop",
+      "trial": "cli-xfer-supplier-pipeline-deal__qqPsd3R",
+      "reward": 0.0
+    },
+    "browser-mail-calendar-supplier-meeting-workbench-ui": {
+      "job": "smoke-fix-nop",
+      "trial": "browser-mail-calendar-supplier-m__F3ZmJQ8",
+      "reward": 0.0
+    },
+    "browser-web-research-electric-cargo-tricycle-market-report": {
+      "job": "smoke-fix-nop",
+      "trial": "browser-web-research-electric-ca__jEF56is",
+      "reward": 0.0
+    },
+    "cli-commerce-camping-stove-listing-config": {
+      "job": "smoke-fix-nop",
+      "trial": "cli-commerce-camping-stove-listi__adpSa4w",
+      "reward": 0.0
+    },
+    "api-amazon-margin-floor-audit": {
+      "job": "smoke-nop",
+      "trial": "api-amazon-margin-floor-audit__9qG3hhW",
+      "reward": 0.0
+    },
+    "browser-alibaba-custom-yoga-mat-publish": {
+      "job": "smoke-nop",
+      "trial": "browser-alibaba-custom-yoga-mat__hWk2JWv",
+      "reward": 0.0
+    },
+    "cli-alibaba-custom-yoga-mat-publish": {
+      "job": "smoke-nop",
+      "trial": "cli-alibaba-custom-yoga-mat-publ__QTPkcnf",
+      "reward": 0.0
+    },
+    "cli-stripe-ops-gauntlet": {
+      "job": "smoke-nop",
+      "trial": "cli-stripe-ops-gauntlet__9nujbTd",
+      "reward": 0.0
+    },
+    "cli-xfer-customs-zibo-regulated-evidence-room": {
+      "job": "smoke-nop",
+      "trial": "cli-xfer-customs-zibo-regulated__onEbgLo",
+      "reward": 0.0
+    },
+    "file-commerce-ops-lc-eco-tote-discrepancy-audit": {
+      "job": "smoke-nop",
+      "trial": "file-commerce-ops-lc-eco-tote-di__JbJ9zmw",
+      "reward": 0.0
+    }
+  },
+  "oracle": {
+    "api-gmail-invoice-hold-mcp": {
+      "job": "batch1-oracle",
+      "trial": "api-gmail-invoice-hold-mcp__KVQARUK",
+      "reward": 1.0
+    },
+    "api-gmail-vendor-brief-mcp": {
+      "job": "batch1-oracle",
+      "trial": "api-gmail-vendor-brief-mcp__PTF9o3f",
+      "reward": 1.0
+    },
+    "api-google-docs-price-list-update-mcp": {
+      "job": "batch1-oracle",
+      "trial": "api-google-docs-price-list-updat__XeV5LGC",
+      "reward": 1.0
+    },
+    "api-google-docs-supplier-risk-rollup-mcp": {
+      "job": "batch1-oracle",
+      "trial": "api-google-docs-supplier-risk-ro__322jJtv",
+      "reward": 1.0
+    },
+    "api-slack-contacts-procurement-issue-escalation-routing": {
+      "job": "batch1-oracle",
+      "trial": "api-slack-contacts-procurement-i__E8F7rkh",
+      "reward": 1.0
+    },
+    "api-slack-contacts-sourcing-project-status-brief": {
+      "job": "batch1-oracle",
+      "trial": "api-slack-contacts-sourcing-proj__PcPTsqU",
+      "reward": 1.0
+    },
+    "api-slack-supplier-quote-thread-consolidation": {
+      "job": "batch1-oracle",
+      "trial": "api-slack-supplier-quote-thread__iQrWgAH",
+      "reward": 1.0
+    },
+    "api-travel-asia-supplier-tour-handoff": {
+      "job": "batch1-oracle",
+      "trial": "api-travel-asia-supplier-tour-ha__wikGfqg",
+      "reward": 1.0
+    },
+    "browser-alibaba-yushengxm-shop-diagnosis": {
+      "job": "batch1-oracle",
+      "trial": "browser-alibaba-yushengxm-shop-d__kqegDFG",
+      "reward": 1.0
+    },
+    "browser-gmail-compliance-evidence": {
+      "job": "batch1-oracle",
+      "trial": "browser-gmail-compliance-evidenc__t2WqueE",
+      "reward": 1.0
+    },
+    "browser-gmail-launch-triage": {
+      "job": "batch1-oracle",
+      "trial": "browser-gmail-launch-triage__tNArEzQ",
+      "reward": 1.0
+    },
+    "browser-gmail-returns-escalation": {
+      "job": "batch1-oracle",
+      "trial": "browser-gmail-returns-escalation__uyZJFVB",
+      "reward": 1.0
+    },
+    "browser-gmail-rfq-filter": {
+      "job": "batch1-oracle",
+      "trial": "browser-gmail-rfq-filter__sxYn9S5",
+      "reward": 1.0
+    },
+    "browser-gmail-shipment-appointment": {
+      "job": "batch1-oracle",
+      "trial": "browser-gmail-shipment-appointme__ANcjn9W",
+      "reward": 1.0
+    },
+    "browser-gmail-supplier-spoof-triage": {
+      "job": "batch1-oracle",
+      "trial": "browser-gmail-supplier-spoof-tri__yv8wBEu",
+      "reward": 1.0
+    },
+    "browser-gmail-vendor-brief": {
+      "job": "batch1-oracle",
+      "trial": "browser-gmail-vendor-brief__NxDmXDZ",
+      "reward": 1.0
+    },
+    "browser-google-docs-feed-qa-brief": {
+      "job": "batch1-oracle",
+      "trial": "browser-google-docs-feed-qa-brie__ckmYnom",
+      "reward": 1.0
+    },
+    "browser-google-docs-returns-comment-resolution": {
+      "job": "batch1-oracle",
+      "trial": "browser-google-docs-returns-comm__ZyU8p5B",
+      "reward": 1.0
+    },
+    "browser-reddit-auth-browse": {
+      "job": "batch1-oracle",
+      "trial": "browser-reddit-auth-browse__AbiYNpd",
+      "reward": 1.0
+    },
+    "browser-web-research-seamless-tape-seo-title-pack": {
+      "job": "batch1-oracle",
+      "trial": "browser-web-research-seamless-ta__S8EDo3t",
+      "reward": 1.0
+    },
+    "browser-web-research-unitedenergytech-huayue-comparison": {
+      "job": "batch1-oracle",
+      "trial": "browser-web-research-unitedenerg__XXv5WfB",
+      "reward": 1.0
+    },
+    "cli-commerce-skincare-order-reconciliation": {
+      "job": "batch1-oracle",
+      "trial": "cli-commerce-skincare-order-reco__DHhiz2L",
+      "reward": 1.0
+    },
+    "cli-stripe-ops-gauntlet": {
+      "job": "batch1-oracle",
+      "trial": "cli-stripe-ops-gauntlet__ftdLcCN",
+      "reward": 1.0
+    },
+    "file-commerce-ops-gpon-olt-topology-diagram": {
+      "job": "batch1-oracle",
+      "trial": "file-commerce-ops-gpon-olt-topol__jhVHH2q",
+      "reward": 1.0
+    },
+    "file-commerce-ops-hengyan-english-site-build": {
+      "job": "batch1-oracle",
+      "trial": "file-commerce-ops-hengyan-englis__KssgBaM",
+      "reward": 1.0
+    },
+    "file-commerce-ops-marketplace-listing-claim-substantiation": {
+      "job": "batch1-oracle",
+      "trial": "file-commerce-ops-marketplace-li__mDNjSfA",
+      "reward": 1.0
+    },
+    "file-commerce-ops-marketplace-variant-merger-audit": {
+      "job": "batch1-oracle",
+      "trial": "file-commerce-ops-marketplace-va__EMm3Ebq",
+      "reward": 1.0
+    },
+    "file-commerce-ops-multilang-rfq-contradiction-extract": {
+      "job": "batch1-oracle",
+      "trial": "file-commerce-ops-multilang-rfq__dKuTYVA",
+      "reward": 1.0
+    },
+    "file-commerce-ops-returns-dispute-evidence-pack": {
+      "job": "batch1-oracle",
+      "trial": "file-commerce-ops-returns-disput__gbAevgK",
+      "reward": 1.0
+    },
+    "file-commerce-ops-search-ad-bid-optimization": {
+      "job": "batch1-oracle",
+      "trial": "file-commerce-ops-search-ad-bid__sTYYe9s",
+      "reward": 1.0
+    },
+    "file-commerce-ops-suppressed-listing-recovery-workbench": {
+      "job": "batch1-oracle",
+      "trial": "file-commerce-ops-suppressed-lis__SRDdZJ2",
+      "reward": 1.0
+    },
+    "file-commerce-ops-thailand-gadgets-1111-promo-plan": {
+      "job": "batch1-oracle",
+      "trial": "file-commerce-ops-thailand-gadge__jwPZHzF",
+      "reward": 1.0
+    },
+    "file-google-trends-csv-flatten": {
+      "job": "batch1-oracle",
+      "trial": "file-google-trends-csv-flatten__tXz3qaN",
+      "reward": 1.0
+    },
+    "file-google-trends-data-quality-audit": {
+      "job": "batch1-oracle",
+      "trial": "file-google-trends-data-quality__DjsEqxb",
+      "reward": 1.0
+    },
+    "file-google-trends-html-report-audit": {
+      "job": "batch1-oracle",
+      "trial": "file-google-trends-html-report-a__Nye7tPz",
+      "reward": 1.0
+    },
+    "file-google-trends-shopping-intent-discern": {
+      "job": "batch1-oracle",
+      "trial": "file-google-trends-shopping-inte__ScvLjtq",
+      "reward": 1.0
+    },
+    "file-logistics-cargo-insurance-multiparty-allocation": {
+      "job": "batch1-oracle",
+      "trial": "file-logistics-cargo-insurance-m__C64tirX",
+      "reward": 1.0
+    },
+    "file-logistics-dangerous-goods-packaging-audit": {
+      "job": "batch1-oracle",
+      "trial": "file-logistics-dangerous-goods-p__X5gAkKu",
+      "reward": 1.0
+    },
+    "api-gmail-supplier-rfq-triage": {
+      "job": "batch2-oracle",
+      "trial": "api-gmail-supplier-rfq-triage__xqeiZ6E",
+      "reward": 1.0
+    },
+    "browser-alibaba-bluetooth-earbuds-mixed-publish": {
+      "job": "batch2-oracle",
+      "trial": "browser-alibaba-bluetooth-earbud__StdGMuD",
+      "reward": 1.0
+    },
+    "browser-alibaba-led-bulb-simple-publish": {
+      "job": "batch2-oracle",
+      "trial": "browser-alibaba-led-bulb-simple__GRkqJ7d",
+      "reward": 1.0
+    },
+    "browser-alibaba-pneumatic-valve-publish": {
+      "job": "batch2-oracle",
+      "trial": "browser-alibaba-pneumatic-valve__3r7ochC",
+      "reward": 1.0
+    },
+    "browser-alibaba-silicone-kitchenware-publish": {
+      "job": "batch2-oracle",
+      "trial": "browser-alibaba-silicone-kitchen__yydMzVS",
+      "reward": 1.0
+    },
+    "browser-alibaba-stainless-bottle-publish": {
+      "job": "batch2-oracle",
+      "trial": "browser-alibaba-stainless-bottle__UR5kPHC",
+      "reward": 1.0
+    },
+    "browser-shopify-product-candle": {
+      "job": "batch2-oracle",
+      "trial": "browser-shopify-product-candle__MgpgP9P",
+      "reward": 1.0
+    },
+    "browser-shopify-storefront-brand-refresh": {
+      "job": "batch2-oracle",
+      "trial": "browser-shopify-storefront-brand__866aQ3T",
+      "reward": 1.0
+    },
+    "browser-shopify-theme-bakery": {
+      "job": "batch2-oracle",
+      "trial": "browser-shopify-theme-bakery__SpneFbZ",
+      "reward": 1.0
+    },
+    "cli-alibaba-bluetooth-earbuds-mixed-publish": {
+      "job": "batch2-oracle",
+      "trial": "cli-alibaba-bluetooth-earbuds-mi__W7AyNea",
+      "reward": 1.0
+    },
+    "cli-alibaba-led-bulb-simple-publish": {
+      "job": "batch2-oracle",
+      "trial": "cli-alibaba-led-bulb-simple-publ__pzxgUq6",
+      "reward": 1.0
+    },
+    "cli-alibaba-pneumatic-valve-publish": {
+      "job": "batch2-oracle",
+      "trial": "cli-alibaba-pneumatic-valve-publ__X6jyzK7",
+      "reward": 1.0
+    },
+    "cli-alibaba-silicone-kitchenware-publish": {
+      "job": "batch2-oracle",
+      "trial": "cli-alibaba-silicone-kitchenware__SGfNvQG",
+      "reward": 1.0
+    },
+    "cli-alibaba-stainless-bottle-publish": {
+      "job": "batch2-oracle",
+      "trial": "cli-alibaba-stainless-bottle-pub__qiCNzcE",
+      "reward": 1.0
+    },
+    "cli-amazon-headphone-sourcing": {
+      "job": "batch2-oracle",
+      "trial": "cli-amazon-headphone-sourcing__BZu5BwY",
+      "reward": 1.0
+    },
+    "cli-box-artwork-launch-cleanup": {
+      "job": "batch2-oracle",
+      "trial": "cli-box-artwork-launch-cleanup__cqZdDCa",
+      "reward": 1.0
+    },
+    "cli-box-supplier-docroom-audit": {
+      "job": "batch2-oracle",
+      "trial": "cli-box-supplier-docroom-audit__RJnhy4T",
+      "reward": 1.0
+    },
+    "cli-commerce-portable-projector-listing": {
+      "job": "batch2-oracle",
+      "trial": "cli-commerce-portable-projector__27ibz8d",
+      "reward": 1.0
+    },
+    "cli-commerce-smartwatch-promo-campaign": {
+      "job": "batch2-oracle",
+      "trial": "cli-commerce-smartwatch-promo-ca__zVGpTqr",
+      "reward": 1.0
+    },
+    "cli-dws-cross-market-price-audit": {
+      "job": "batch2-oracle",
+      "trial": "cli-dws-cross-market-price-audit__q5e3RTG",
+      "reward": 1.0
+    },
+    "cli-dws-feed-qa-weekly-report": {
+      "job": "batch2-oracle",
+      "trial": "cli-dws-feed-qa-weekly-report__kaiH4aA",
+      "reward": 1.0
+    },
+    "cli-dws-po-exception-triage": {
+      "job": "batch2-oracle",
+      "trial": "cli-dws-po-exception-triage__RRjchB8",
+      "reward": 1.0
+    },
+    "cli-dws-supplier-compliance-review": {
+      "job": "batch2-oracle",
+      "trial": "cli-dws-supplier-compliance-revi__7GmBeeL",
+      "reward": 1.0
+    },
+    "cli-google-trends-counterfactual-rebalance": {
+      "job": "batch2-oracle",
+      "trial": "cli-google-trends-counterfactual__VeWNNEi",
+      "reward": 1.0
+    },
+    "cli-google-trends-data-quality-audit": {
+      "job": "batch2-oracle",
+      "trial": "cli-google-trends-data-quality-a__AkXJyTu",
+      "reward": 1.0
+    },
+    "cli-google-trends-html-report-audit": {
+      "job": "batch2-oracle",
+      "trial": "cli-google-trends-html-report-au__s7ptRsz",
+      "reward": 1.0
+    },
+    "cli-google-workspace-deck-reconciliation": {
+      "job": "batch2-oracle",
+      "trial": "cli-google-workspace-deck-reconc__DJSF3kR",
+      "reward": 1.0
+    },
+    "cli-google-workspace-replenishment-watchlist": {
+      "job": "batch2-oracle",
+      "trial": "cli-google-workspace-replenishme__s6aKmGW",
+      "reward": 1.0
+    },
+    "cli-google-workspace-supplier-quote-consolidation": {
+      "job": "batch2-oracle",
+      "trial": "cli-google-workspace-supplier-qu__nF4vXnt",
+      "reward": 1.0
+    },
+    "cli-jira-supplier-defect-triage": {
+      "job": "batch2-oracle",
+      "trial": "cli-jira-supplier-defect-triage__GUHeVKJ",
+      "reward": 1.0
+    },
+    "cli-notion-backlog-qa-triage": {
+      "job": "batch2-oracle",
+      "trial": "cli-notion-backlog-qa-triage__RGKseQg",
+      "reward": 1.0
+    },
+    "cli-notion-worker-release-readiness": {
+      "job": "batch2-oracle",
+      "trial": "cli-notion-worker-release-readin__YWgBrX9",
+      "reward": 1.0
+    },
+    "cli-todoist-sourcing-schedule": {
+      "job": "batch2-oracle",
+      "trial": "cli-todoist-sourcing-schedule__SqDuBmd",
+      "reward": 1.0
+    },
+    "browser-freightos-booking-fastest": {
+      "job": "batch3-oracle",
+      "trial": "browser-freightos-booking-fastes__Y5FFEKb",
+      "reward": 1.0
+    },
+    "browser-freightos-booking-rated": {
+      "job": "batch3-oracle",
+      "trial": "browser-freightos-booking-rated__Az9pZtF",
+      "reward": 1.0
+    },
+    "browser-freightos-booking": {
+      "job": "batch3-oracle",
+      "trial": "browser-freightos-booking__MiHg5Nt",
+      "reward": 1.0
+    },
+    "browser-freightos-route-optimization": {
+      "job": "batch3-oracle",
+      "trial": "browser-freightos-route-optimiza__NXWCNDH",
+      "reward": 1.0
+    },
+    "cli-commerce-cross-platform-shopping": {
+      "job": "batch3-oracle",
+      "trial": "cli-commerce-cross-platform-shop__jZn7tgD",
+      "reward": 1.0
+    },
+    "cli-dws-block-edit-product-table": {
+      "job": "batch3-oracle",
+      "trial": "cli-dws-block-edit-product-table__GPG7E3s",
+      "reward": 1.0
+    },
+    "cli-dws-comment-review-revision": {
+      "job": "batch3-oracle",
+      "trial": "cli-dws-comment-review-revision__CjpeuXs",
+      "reward": 1.0
+    },
+    "cli-notion-supplier-evidence-upload": {
+      "job": "batch3-oracle",
+      "trial": "cli-notion-supplier-evidence-upl__xbn22FZ",
+      "reward": 1.0
+    },
+    "cli-stripe-fleet-pricing-rollout": {
+      "job": "batch3-oracle",
+      "trial": "cli-stripe-fleet-pricing-rollout__kvCKHYU",
+      "reward": 1.0
+    },
+    "cli-stripe-supplier-payment-refund": {
+      "job": "batch3-oracle",
+      "trial": "cli-stripe-supplier-payment-refu__YMcNWnh",
+      "reward": 1.0
+    },
+    "cli-stripe-trial-conversion": {
+      "job": "batch3-oracle",
+      "trial": "cli-stripe-trial-conversion__osHKqft",
+      "reward": 1.0
+    },
+    "cli-stripe-webhook-payment-pipeline": {
+      "job": "batch3-oracle",
+      "trial": "cli-stripe-webhook-payment-pipel__XzKUxS8",
+      "reward": 1.0
+    },
+    "cli-xfer-customs-freight-anomaly-trace": {
+      "job": "batch3-oracle",
+      "trial": "cli-xfer-customs-freight-anomaly__DjCwkBU",
+      "reward": 1.0
+    },
+    "cli-xfer-customs-medtech-quality-dossier-control": {
+      "job": "batch3-oracle",
+      "trial": "cli-xfer-customs-medtech-quality__LFJTVsR",
+      "reward": 1.0
+    },
+    "cli-xfer-customs-procurement-control-tower": {
+      "job": "batch3-oracle",
+      "trial": "cli-xfer-customs-procurement-con__8JMLuhK",
+      "reward": 1.0
+    },
+    "cli-xfer-customs-tiered-approval-routing": {
+      "job": "batch3-oracle",
+      "trial": "cli-xfer-customs-tiered-approval__MvNZqjb",
+      "reward": 1.0
+    },
+    "cli-xfer-subscription-anomaly-jira-followup": {
+      "job": "batch3-oracle",
+      "trial": "cli-xfer-subscription-anomaly-ji__L9JY5T4",
+      "reward": 1.0
+    },
+    "cli-stripe-billing-audit-repair": {
+      "job": "batch4-oracle",
+      "trial": "cli-stripe-billing-audit-repair__kjTNeMh",
+      "reward": 1.0
+    },
+    "cli-stripe-invoice-reconciliation": {
+      "job": "batch4-oracle",
+      "trial": "cli-stripe-invoice-reconciliatio__hFeDsae",
+      "reward": 1.0
+    },
+    "cli-stripe-saas-subscription-onboard": {
+      "job": "batch4-oracle",
+      "trial": "cli-stripe-saas-subscription-onb__LJh6CWe",
+      "reward": 1.0
+    },
+    "cli-xfer-customs-dual-source-reconciliation": {
+      "job": "batch4-oracle",
+      "trial": "cli-xfer-customs-dual-source-rec__4QaPGLv",
+      "reward": 1.0
+    },
+    "cli-xfer-customs-export-control-relabel": {
+      "job": "batch4-oracle",
+      "trial": "cli-xfer-customs-export-control__HSGzY5E",
+      "reward": 1.0
+    },
+    "cli-xfer-customs-supplier-roster-refresh": {
+      "job": "batch4-oracle",
+      "trial": "cli-xfer-customs-supplier-roster__HbFQAiw",
+      "reward": 1.0
+    },
+    "cli-xfer-customs-trade-finance-pipeline": {
+      "job": "batch4-oracle",
+      "trial": "cli-xfer-customs-trade-finance-p__SPrDpqh",
+      "reward": 1.0
+    },
+    "cli-xfer-invoice-followup-task-queue": {
+      "job": "batch4-oracle",
+      "trial": "cli-xfer-invoice-followup-task-q__ZJyYLTB",
+      "reward": 1.0
+    },
+    "cli-xfer-supplier-pipeline-deal-tracker": {
+      "job": "batch4-oracle",
+      "trial": "cli-xfer-supplier-pipeline-deal__ex8Sf5u",
+      "reward": 1.0
+    },
+    "cli-xfer-fda-drug-recall-credit-freeze": {
+      "job": "batch5-oracle",
+      "trial": "cli-xfer-fda-drug-recall-credit__VYu6jd6",
+      "reward": 1.0
+    },
+    "cli-xfer-fda-food-recall-war-room": {
+      "job": "batch5-oracle",
+      "trial": "cli-xfer-fda-food-recall-war-roo__wtQWffL",
+      "reward": 1.0
+    },
+    "browser-mail-calendar-supplier-meeting-workbench-ui": {
+      "job": "smoke-fix-oracle",
+      "trial": "browser-mail-calendar-supplier-m__HWWKrWg",
+      "reward": 1.0
+    },
+    "browser-web-research-electric-cargo-tricycle-market-report": {
+      "job": "smoke-fix-oracle",
+      "trial": "browser-web-research-electric-ca__JwwQdgg",
+      "reward": 1.0
+    },
+    "cli-commerce-camping-stove-listing-config": {
+      "job": "smoke-fix-oracle",
+      "trial": "cli-commerce-camping-stove-listi__nHEDQfR",
+      "reward": 1.0
+    },
+    "cli-xfer-customs-zibo-regulated-evidence-room": {
+      "job": "smoke-fix-oracle",
+      "trial": "cli-xfer-customs-zibo-regulated__Ue7noN5",
+      "reward": 1.0
+    },
+    "api-amazon-margin-floor-audit": {
+      "job": "smoke-oracle",
+      "trial": "api-amazon-margin-floor-audit__QbmYswZ",
+      "reward": 1.0
+    },
+    "browser-alibaba-custom-yoga-mat-publish": {
+      "job": "smoke-oracle",
+      "trial": "browser-alibaba-custom-yoga-mat__jQEZjRB",
+      "reward": 1.0
+    },
+    "cli-alibaba-custom-yoga-mat-publish": {
+      "job": "smoke-oracle",
+      "trial": "cli-alibaba-custom-yoga-mat-publ__Z8JNg2s",
+      "reward": 1.0
+    },
+    "file-commerce-ops-lc-eco-tote-discrepancy-audit": {
+      "job": "smoke-oracle",
+      "trial": "file-commerce-ops-lc-eco-tote-di__WDkZJGh",
+      "reward": 1.0
+    }
+  }
+}
